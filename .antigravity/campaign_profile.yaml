@@ -1,11 +1,11 @@
 slug: turtle-island-ca-qc-kanienkehaka-master-litigation
-repo_path: W:/Legal/US_TURTLE_ISLAND_NATIVES/turtle-island-ca-qc-kanienkehaka-master-litigation
+repo_path: .
 offender_iso2: CA
 offending_nation: Canada, Quebec & Ontario
 affected_people: Kanien'kehá:ka (Mohawk) Nation (Kahnawake, Kanehsatà:ke, Tyendinaga; cross-ref Akwesasne)
-sister_primary_repo: turtle-island-ca-nunavut-inuit-master-litigation
+sister_primary_repo: turtle-island-ca-nu-nunavut-inuit-master-litigation
 sister_cross_refs:
-- turtle-island-ca-haudenosaunee-master-litigation
+- turtle-island-ca-on-qc-haudenosaunee-master-litigation
 - turtle-island-ca-qc-first-nations-master-litigation
 - turtle-island-us-ny-haudenosaunee-akwesasne-master-litigation
 modern_anchor_label: Bill C-39 (S.C. 2026, c. 36) & Port of Montreal Contrecœur / Seaway Corridors

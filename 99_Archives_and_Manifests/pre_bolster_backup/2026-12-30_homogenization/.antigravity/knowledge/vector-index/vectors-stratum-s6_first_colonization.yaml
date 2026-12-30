@@ -1,0 +1,55 @@
+vector_index:
+  campaign: turtle-island-ca-qc-kanienkehaka-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S6_FIRST_COLONIZATION
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: KAN-0013
+    vector_name: 1535 Cartier (Hochelaga) & 1609 Champlain Warfare
+    historical_date: 1535-1609
+    year_start: 1535
+    year_end: 1609
+    era: S6_FIRST_COLONIZATION
+    category: Earliest European Colonization (Montreal/Mohawk)
+    significance: CRITICAL
+    stratum: S6_FIRST_COLONIZATION
+    sector: CA_Strata
+    description: Jacques Cartier reached Hochelaga (Montreal Island, Oct. 1535) claiming lands for France; Champlain's
+      1609 gun-attack sparked a century of French-Haudenosaunee war & fur-trade destabilization.
+    actors_and_roles:
+    - name: Jacques Cartier / Samuel de Champlain
+      category: STATE
+      role: French colonizers
+      interest: Control St. Lawrence-Great Lakes nexus
+    follow_the_money: Gateway to continental fur trade seized via imperial claim & firearms.
+    motive_and_quid_pro_quo: Bypass Mohawk control of St. Lawrence rapids & river trade.
+    beneficiaries_and_losers:
+      winners:
+      - French Crown & fur companies
+      losers:
+      - St. Lawrence Iroquoians & Kanien'kehá:ka
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1535 Cartier (Hochelaga) & 1609 Champlain / 1680 Kahnawake Mission Grant
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & Port of Montreal Contrecœur / Seaway Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - KAN-0009
+    - KAN-0012
+    primary_source: Cartier/Champlain chronicles (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1535 Cartier (Hochelaga) & 1609 Champlain Warfare (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

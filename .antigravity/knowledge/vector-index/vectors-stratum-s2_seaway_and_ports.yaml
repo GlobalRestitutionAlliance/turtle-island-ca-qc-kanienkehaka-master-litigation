@@ -43,7 +43,7 @@ vector_index:
     - KAN-0011
     - KAN-VEC-0001
     primary_source: MCK CC39 brief (local vault)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
@@ -93,7 +93,7 @@ vector_index:
     - KAN-0010
     - KAN-VEC-0001
     primary_source: Kahnawake Seaway grievance files (PENDING_PRIMARY_SOURCE)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead

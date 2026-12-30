@@ -45,7 +45,7 @@ vector_index:
     - KAN-0013
     - KAN-VEC-0001
     primary_source: Seigneurial grant archives (PENDING_PRIMARY_SOURCE)
-    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
     - government_archive
     - research_lead
