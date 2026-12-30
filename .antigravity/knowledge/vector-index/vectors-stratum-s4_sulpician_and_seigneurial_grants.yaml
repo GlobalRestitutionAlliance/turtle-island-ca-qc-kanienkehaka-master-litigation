@@ -1,0 +1,59 @@
+vector_index:
+  campaign: turtle-island-ca-qc-kanienkehaka-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S4_SULPICIAN_AND_SEIGNEURIAL_GRANTS
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: KAN-0012
+    vector_name: 1680 Sault St. Louis Seigneury & 1717/1735 Sulpician Two Mountains Grants
+    historical_date: 1680-1860
+    year_start: 1680
+    year_end: 1860
+    era: S4_SULPICIAN_AND_SEIGNEURIAL_GRANTS
+    category: Seigneurial Trust Diversion
+    significance: CRITICAL
+    stratum: S4_SULPICIAN_AND_SEIGNEURIAL_GRANTS
+    sector: CA_Strata
+    description: King Louis XIV's 1680 grant of Sault St. Louis (Kahnawake) and 1717/1735 Lake of Two Mountains
+      grant (Kanehsatà:ke) were converted by church/Crown administrations into non-Indigenous settler sales and
+      timber cuts — forming the direct legal root of the 1990 Oka crisis and modern Seigneury land claims.
+    actors_and_roles:
+    - name: French Crown / Jesuit & Sulpician Orders
+      category: CHURCH
+      role: Trustees turned land sellers
+      interest: Revenue from settler lots & timber
+    follow_the_money: Large swaths of South Shore Montreal & Oka sold off to settlers without Mohawk surrender.
+    motive_and_quid_pro_quo: Monetize strategic Montreal-perimeter mission lands.
+    beneficiaries_and_losers:
+      winners:
+      - Sulpician Order
+      - Montreal-region developers
+      losers:
+      - Kahnawake & Kanehsatà:ke Mohawk Nations
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1535 Cartier (Hochelaga) & 1609 Champlain / 1680 Kahnawake Mission Grant
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & Port of Montreal Contrecœur / Seaway Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - KAN-0008
+    - KAN-0009
+    - KAN-0013
+    - KAN-VEC-0001
+    primary_source: Seigneurial grant archives (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1680 Sault St. Louis Seigneury & 1717/1735 Sulpician Two Mountains Grants (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

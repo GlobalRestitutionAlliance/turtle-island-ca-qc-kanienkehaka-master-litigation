@@ -1,0 +1,64 @@
+vector_index:
+  campaign: turtle-island-ca-qc-kanienkehaka-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S2_OKA_AND_KANEHSATAKE
+  total_vectors: 1
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: KAN-VEC-0001
+    vector_name: 1990 Oka crisis and Kanehsatà:ke/Kahnawake blockades (verify record)
+    historical_date: '1990'
+    year_start: 1990
+    year_end: 1990
+    era: S2_OKA_AND_KANEHSATAKE
+    category: Armed Land-Defense Crisis
+    significance: CRITICAL
+    stratum: S2_OKA_AND_KANEHSATAKE
+    sector: CA_Strata
+    description: Preserved existing skeleton vector. 78-day armed standoff (July 11 – Sept. 26, 1990) sparked by
+      Municipality of Oka's plan to expand a 9-hole golf course onto ancestral Kanehsatà:ke burial ground (The Pines);
+      death of SQ Cpl. Marcel Lemay, Mercier Bridge closure by Kahnawake, deployment of ~4,000+ Canadian Armed Forces
+      troops (Operation Salon). Catalyzed the Royal Commission on Aboriginal Peoples (RCAP 1996).
+    actors_and_roles:
+    - name: Municipality of Oka / SQ / Canadian Armed Forces
+      category: MILITARY_POLICE
+      role: Municipal proponent & armed forces
+      interest: Expand golf course / clear barricades
+    - name: Kanien'kehá:ka of Kanehsatà:ke & Kahnawake
+      category: FIRST_NATION
+      role: Land defenders
+      interest: Protect sacred Pines & sovereignty
+    follow_the_money: Real-estate/golf-course value vs. federal buyout (~$5.3M initial Pines parcels — verify exact
+      figure) & unresolved title today.
+    motive_and_quid_pro_quo: Enforce municipal property claim over unresolved Sulpician-era Indigenous land.
+    beneficiaries_and_losers:
+      winners:
+      - Municipal development interests
+      losers:
+      - Kanehsatà:ke & Kahnawake communities
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1535 Cartier (Hochelaga) & 1609 Champlain / 1680 Kahnawake Mission Grant
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & Port of Montreal Contrecœur / Seaway Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - KAN-0001
+    - KAN-0010
+    - KAN-0011
+    - KAN-0012
+    primary_source: RCAP Vols. 1-5 (cross-ref prairies-metis ledger); public archival film/records
+    corroborating_sources: turtle-island-ca-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: 1990 Oka crisis and Kanehsatà:ke/Kahnawake blockades (verify record) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

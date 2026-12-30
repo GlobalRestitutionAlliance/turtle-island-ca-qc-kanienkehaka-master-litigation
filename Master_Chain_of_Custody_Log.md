@@ -21,3 +21,4 @@ validation against `VERIFICATION_KEYS/sha256_manifest.txt`.
 
 *(No AUTHENTICATED status is asserted for any instrument in this repository until human custodial
 authentication and counsel review are completed.)*
+| 2026-12-30 | Vein Engine v1.0.0 | 14 vecs, 8 vein, 8 strata, 24 actors, 28 edges | `LOCAL_ONLY_NO_REMOTE` |

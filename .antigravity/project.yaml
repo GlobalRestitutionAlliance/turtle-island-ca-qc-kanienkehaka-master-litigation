@@ -1,0 +1,16 @@
+campaign: turtle-island-ca-qc-kanienkehaka-master-litigation
+offending_nation: Canada, Quebec & Ontario
+offending_iso2: CA
+victim_polity: Kanien'kehá:ka (Mohawk) Nation (Kahnawake, Kanehsatà:ke, Tyendinaga;
+  cross-ref Akwesasne)
+modern_anchor: Bill C-39 (S.C. 2026, c. 36) & Port of Montreal Contrecœur / Seaway
+  Corridors
+origin_anchor: 1535 Cartier (Hochelaga) & 1609 Champlain / 1680 Kahnawake Mission
+  Grant
+total_vectors: 14
+vein_nodes: 8
+total_strata: 8
+total_actors: 24
+total_edges: 28
+status: PHASE_D_E_LOCAL_ONLY_NOT_ON_GITHUB
+engine: 1.0.0
