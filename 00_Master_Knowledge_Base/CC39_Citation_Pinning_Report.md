@@ -1,6 +1,6 @@
 # Evidence-to-Draft Citation Pinning Report — `turtle-island-ca-qc-kanienkehaka-master-litigation`
 
-**Generated:** 2027-01-02T08:17:25Z | **Bound Briefs in Repo Ledger:** **23** | **Draft Citations Pinned (Local SHA-256 + Page):** **5** | **Vault-Only Unbound Leads:** **7**
+**Generated:** 2027-01-02T08:59:45Z | **Bound Briefs in Repo Ledger:** **23** | **Draft Citations Pinned (Local SHA-256 + Page):** **5** | **Vault-Only Unbound Leads:** **7**
 > *Mechanical page-span pinning from `cc39_corpus_fts5.sqlite` (`PUBLIC_CAPTURE_UNAUTHENTICATED`). Zero legal verification claimed — Phase H qualified counsel must review original PDFs.*
 
 ## Pinned Draft Citations (Repo `Immutable_Ledger` + Exact Page)
