@@ -9,13 +9,13 @@ standalone validation never reads another repository.
 | Relationship | Repository | Registry track | Notes |
 | :--- | :--- | :--- | :--- |
 | Template baseline (quality bar) | `latam-us-cu-cuba-master-litigation` | `hist` | Cuba Baseline exemplar; vendored standard. |
-| Same nation - Canada confederacy level | `turtle-island-ca-on-qc-haudenosaunee-master-litigation` | `hist` | Haudenosaunee (ON/QC); cohesive boundary: confederacy-level claims there. |
+| Same nation - Canada confederacy level | `turtle-island-ca-on-haudenosaunee-master-litigation` | `hist` | Haudenosaunee (ON/QC); cohesive boundary: confederacy-level claims there. |
 | Same nation - US-side community | `turtle-island-us-ny-haudenosaunee-akwesasne-master-litigation` | `hist` | Akwesasne Mohawk Nation (US offending-nation dimension). |
 | Neighbouring campaign | `turtle-island-ca-nu-nunavut-inuit-master-litigation` | `hist` | Inuit of Nunavut campaign; distinct nation. |
 
 ## Scope boundary
 
-This repository keeps the Quebec jurisdiction scope; the Canada-level Haudenosaunee confederacy campaign is `turtle-island-ca-on-qc-haudenosaunee-master-litigation` and the US-side Akwesasne campaign is `turtle-island-us-ny-haudenosaunee-akwesasne-master-litigation` (advisory links only).
+This repository keeps the Quebec jurisdiction scope; the Canada-level Haudenosaunee confederacy campaign is `turtle-island-ca-on-haudenosaunee-master-litigation` and the US-side Akwesasne campaign is `turtle-island-us-ny-haudenosaunee-akwesasne-master-litigation` (advisory links only).
 
 ## Registry
 
