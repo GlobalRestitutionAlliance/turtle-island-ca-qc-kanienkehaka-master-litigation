@@ -1,0 +1,364 @@
+vector_index:
+  campaign: turtle-island-ca-qc-kanienkehaka-master-litigation
+  engine: wave3_homogenize_and_cas_apply/1.0
+  stratum: S7_WAVE2_CC39_DEEP_MINING
+  total_vectors: 6
+  last_updated: '2027-01-02T08:17:21Z'
+  vectors:
+  - vector_id: KAN-W3-0001
+    vector_name: 'CC39 Brief Evidence (United Nations Declaration on the Rights of Indigenous Peopl): BRIEF_KAHNAWAKE
+      p.4'
+    historical_date: '2026'
+    year_start: 2026
+    year_end: 2026
+    era: S7_WAVE2_CC39_DEEP_MINING
+    category: CC39 Corpus Deep-Mining Node
+    significance: HIGH
+    stratum: S7_WAVE2_CC39_DEEP_MINING
+    sector: Kanienkehaka_CC39_Deep_Mining
+    description: 'Grounded 451/CC39 evidentiary filing/citation extracted from BRIEF_KAHNAWAKE (p.4, SHA-256 d927093cd923…):
+      "consultation process with Onkwehonwe rights holders. Section 5 of the United Nations Declaration on the Rights
+      of Indigenous Peoples Act (“UNDRIPA”) requires that: The Government of Canada must, in consultation and cooperation"'
+    actors_and_roles:
+    - name: BRIEF_KAHNAWAKE
+      category: CC39_FILER
+      role: House 451/CC39 brief submission
+      interest: Record position on Bill C-39 (S.C. 2026, c. 36)
+    - name: Crown in Right of Canada
+      category: STATE
+      role: Enactor of Bill C-39
+      interest: Fast-tracked project & corridor approvals
+    follow_the_money: Submission BRIEF_KAHNAWAKE addresses capital, regulatory-delay, environmental, labour, or
+      Indigenous rights-holder cost allocation under Bill C-39 (quantum UNQUANTIFIED — volunteer research lead).
+    motive_and_quid_pro_quo: Stakeholder record placed before Parliament's CC39 committee during the 86-day passage
+      of S.C. 2026, c. 36.
+    beneficiaries_and_losers:
+      winners:
+      - Identified by counsel during review of brief record
+      losers:
+      - Kanien'kehá:ka (Mohawk) Nation (Kahnawake, Kanehsatà:ke, Tyendinaga; cross-ref Akwesasne)
+      successors:
+      - Ongoing implementation under S.C. 2026, c. 36
+    timeline_links:
+      antecedents:
+      - Bill C-5 (S.C. 2025, c. 2)
+      - Impact Assessment Act (2019)
+      aftermath:
+      - Royal Assent Dec. 16, 2026 (S.C. 2026, c. 36)
+      modern_successors:
+      - Volunteer counsel evidentiary review queue
+    linked_vectors:
+    - KAN-0001
+    primary_source: https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14326842/br-external/MohawkCouncilOfKahnawake-e.pdf
+      (page 4, local cc39_corpus_fts5.sqlite)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation; _SHARED_CA_BILL_C39_VAULT
+    source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+    citation: 'House of Commons 451/CC39 Brief BRIEF_KAHNAWAKE, p. 4 (SHA-256: d927093cd92366d2…) [PUBLIC_CAPTURE_UNAUTHENTICATED]'
+    evidence_hook: Verbatim page-pinned CC39 record for volunteer researcher & counsel review (not verified, not
+      adjudicated).
+    source_artifact_id: BRIEF_KAHNAWAKE
+    sha256_hash: d927093cd92366d25077c7946a97fb3181bf0bbd73ab5a2870b1da9fb0ef31ef
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2027-01-02'
+    vein_node: false
+  - vector_id: KAN-W3-0002
+    vector_name: 'CC39 Brief Evidence (Building Canada Strong Act (Bill C-39, S.C. 2026, c. 36)): BRIEF_HDI p.1'
+    historical_date: '2026'
+    year_start: 2026
+    year_end: 2026
+    era: S7_WAVE2_CC39_DEEP_MINING
+    category: CC39 Corpus Deep-Mining Node
+    significance: HIGH
+    stratum: S7_WAVE2_CC39_DEEP_MINING
+    sector: Kanienkehaka_CC39_Deep_Mining
+    description: 'Grounded 451/CC39 evidentiary filing/citation extracted from BRIEF_HDI (p.1, SHA-256 e4910806ccf0…):
+      "9.445.2389 • info@hdi.land Submission to the Legislative Committee on Bill C-39, The Building Canada Strong
+      Act Introduction The Haudenosaunee Development Institute (HDI"'
+    actors_and_roles:
+    - name: BRIEF_HDI
+      category: CC39_FILER
+      role: House 451/CC39 brief submission
+      interest: Record position on Bill C-39 (S.C. 2026, c. 36)
+    - name: Crown in Right of Canada
+      category: STATE
+      role: Enactor of Bill C-39
+      interest: Fast-tracked project & corridor approvals
+    follow_the_money: Submission BRIEF_HDI addresses capital, regulatory-delay, environmental, labour, or Indigenous
+      rights-holder cost allocation under Bill C-39 (quantum UNQUANTIFIED — volunteer research lead).
+    motive_and_quid_pro_quo: Stakeholder record placed before Parliament's CC39 committee during the 86-day passage
+      of S.C. 2026, c. 36.
+    beneficiaries_and_losers:
+      winners:
+      - Identified by counsel during review of brief record
+      losers:
+      - Kanien'kehá:ka (Mohawk) Nation (Kahnawake, Kanehsatà:ke, Tyendinaga; cross-ref Akwesasne)
+      successors:
+      - Ongoing implementation under S.C. 2026, c. 36
+    timeline_links:
+      antecedents:
+      - Bill C-5 (S.C. 2025, c. 2)
+      - Impact Assessment Act (2019)
+      aftermath:
+      - Royal Assent Dec. 16, 2026 (S.C. 2026, c. 36)
+      modern_successors:
+      - Volunteer counsel evidentiary review queue
+    linked_vectors:
+    - KAN-0001
+    primary_source: https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14324808/br-external/HaudenosauneeDevelopmentInstitute-e.pdf
+      (page 1, local cc39_corpus_fts5.sqlite)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation; _SHARED_CA_BILL_C39_VAULT
+    source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+    citation: 'House of Commons 451/CC39 Brief BRIEF_HDI, p. 1 (SHA-256: e4910806ccf09b4e…) [PUBLIC_CAPTURE_UNAUTHENTICATED]'
+    evidence_hook: Verbatim page-pinned CC39 record for volunteer researcher & counsel review (not verified, not
+      adjudicated).
+    source_artifact_id: BRIEF_HDI
+    sha256_hash: e4910806ccf09b4e7aa1bff29a9b7d286fafee2fb21734d59bcdde83ba0f0768
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2027-01-02'
+    vein_node: false
+  - vector_id: KAN-W3-0003
+    vector_name: 'CC39 Brief Evidence (Canada Transportation Act): BRIEF_MAC p.10'
+    historical_date: '2026'
+    year_start: 2026
+    year_end: 2026
+    era: S7_WAVE2_CC39_DEEP_MINING
+    category: CC39 Corpus Deep-Mining Node
+    significance: HIGH
+    stratum: S7_WAVE2_CC39_DEEP_MINING
+    sector: Kanienkehaka_CC39_Deep_Mining
+    description: 'Grounded 451/CC39 evidentiary filing/citation extracted from BRIEF_MAC (p.10, SHA-256 8193864b7e2a…):
+      "e and National Trade Corridors Councils, and port and Seaway reforms. Canada Transportation Act Undertake
+      a more comprehensive review of the Act to address the market power of the two C"'
+    actors_and_roles:
+    - name: BRIEF_MAC
+      category: CC39_FILER
+      role: House 451/CC39 brief submission
+      interest: Record position on Bill C-39 (S.C. 2026, c. 36)
+    - name: Crown in Right of Canada
+      category: STATE
+      role: Enactor of Bill C-39
+      interest: Fast-tracked project & corridor approvals
+    follow_the_money: Submission BRIEF_MAC addresses capital, regulatory-delay, environmental, labour, or Indigenous
+      rights-holder cost allocation under Bill C-39 (quantum UNQUANTIFIED — volunteer research lead).
+    motive_and_quid_pro_quo: Stakeholder record placed before Parliament's CC39 committee during the 86-day passage
+      of S.C. 2026, c. 36.
+    beneficiaries_and_losers:
+      winners:
+      - Identified by counsel during review of brief record
+      losers:
+      - Kanien'kehá:ka (Mohawk) Nation (Kahnawake, Kanehsatà:ke, Tyendinaga; cross-ref Akwesasne)
+      successors:
+      - Ongoing implementation under S.C. 2026, c. 36
+    timeline_links:
+      antecedents:
+      - Bill C-5 (S.C. 2025, c. 2)
+      - Impact Assessment Act (2019)
+      aftermath:
+      - Royal Assent Dec. 16, 2026 (S.C. 2026, c. 36)
+      modern_successors:
+      - Volunteer counsel evidentiary review queue
+    linked_vectors:
+    - KAN-0001
+    primary_source: https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14324715/br-external/MiningAssociationOfCanada-e.pdf
+      (page 10, local cc39_corpus_fts5.sqlite)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation; _SHARED_CA_BILL_C39_VAULT
+    source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+    citation: 'House of Commons 451/CC39 Brief BRIEF_MAC, p. 10 (SHA-256: 8193864b7e2abae4…) [PUBLIC_CAPTURE_UNAUTHENTICATED]'
+    evidence_hook: Verbatim page-pinned CC39 record for volunteer researcher & counsel review (not verified, not
+      adjudicated).
+    source_artifact_id: BRIEF_MAC
+    sha256_hash: 8193864b7e2abae43aa4a28d2986466c22cc5555017650600fbd502101cca0bd
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2027-01-02'
+    vein_node: false
+  - vector_id: KAN-W3-0004
+    vector_name: 'CC39 Brief Evidence (Montreal Port Authority / Contrecœur): CC39_14327101_CENTRALEDESSYNDICATSDUQUEBEC_067_261026_
+      p.9'
+    historical_date: '2026'
+    year_start: 2026
+    year_end: 2026
+    era: S7_WAVE2_CC39_DEEP_MINING
+    category: CC39 Corpus Deep-Mining Node
+    significance: HIGH
+    stratum: S7_WAVE2_CC39_DEEP_MINING
+    sector: Kanienkehaka_CC39_Deep_Mining
+    description: 'Grounded 451/CC39 evidentiary filing/citation extracted from CC39_14327101_CENTRALEDESSYNDICATSDUQUEBEC_067_261026_
+      (p.9, SHA-256 ccac72a49369…): "at are controversial because of their ecological impacts, such as the Contrecœur
+      terminal (habitat of the Copper Redhorse, a threatened species of fish) or the Matawinie"'
+    actors_and_roles:
+    - name: CC39_14327101_CENTRALEDESSYNDICATSDUQUEBEC_067_261026_
+      category: CC39_FILER
+      role: House 451/CC39 brief submission
+      interest: Record position on Bill C-39 (S.C. 2026, c. 36)
+    - name: Crown in Right of Canada
+      category: STATE
+      role: Enactor of Bill C-39
+      interest: Fast-tracked project & corridor approvals
+    follow_the_money: Submission CC39_14327101_CENTRALEDESSYNDICATSDUQUEBEC_067_261026_ addresses capital, regulatory-delay,
+      environmental, labour, or Indigenous rights-holder cost allocation under Bill C-39 (quantum UNQUANTIFIED —
+      volunteer research lead).
+    motive_and_quid_pro_quo: Stakeholder record placed before Parliament's CC39 committee during the 86-day passage
+      of S.C. 2026, c. 36.
+    beneficiaries_and_losers:
+      winners:
+      - Identified by counsel during review of brief record
+      losers:
+      - Kanien'kehá:ka (Mohawk) Nation (Kahnawake, Kanehsatà:ke, Tyendinaga; cross-ref Akwesasne)
+      successors:
+      - Ongoing implementation under S.C. 2026, c. 36
+    timeline_links:
+      antecedents:
+      - Bill C-5 (S.C. 2025, c. 2)
+      - Impact Assessment Act (2019)
+      aftermath:
+      - Royal Assent Dec. 16, 2026 (S.C. 2026, c. 36)
+      modern_successors:
+      - Volunteer counsel evidentiary review queue
+    linked_vectors:
+    - KAN-0001
+    primary_source: https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14327101/br-external/CentraleDesSyndicatsDuQuebec-067-261026-052-e.pdf
+      (page 9, local cc39_corpus_fts5.sqlite)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation; _SHARED_CA_BILL_C39_VAULT
+    source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+    citation: 'House of Commons 451/CC39 Brief CC39_14327101_CENTRALEDESSYNDICATSDUQUEBEC_067_261026_, p. 9 (SHA-256:
+      ccac72a49369700f…) [PUBLIC_CAPTURE_UNAUTHENTICATED]'
+    evidence_hook: Verbatim page-pinned CC39 record for volunteer researcher & counsel review (not verified, not
+      adjudicated).
+    source_artifact_id: CC39_14327101_CENTRALEDESSYNDICATSDUQUEBEC_067_261026_
+    sha256_hash: ccac72a49369700fb5deb937674881ff2c973c56af5ff8817092ad0354fd2c2c
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2027-01-02'
+    vein_node: false
+  - vector_id: KAN-W3-0005
+    vector_name: 'CC39 Brief Evidence (Canadian Environmental Protection Act, 1999): CC39_14314383_NATIONALMARINEMANUFACTURERSASSOCIATIONCA
+      p.3'
+    historical_date: '2026'
+    year_start: 2026
+    year_end: 2026
+    era: S7_WAVE2_CC39_DEEP_MINING
+    category: CC39 Corpus Deep-Mining Node
+    significance: HIGH
+    stratum: S7_WAVE2_CC39_DEEP_MINING
+    sector: Kanienkehaka_CC39_Deep_Mining
+    description: 'Grounded 451/CC39 evidentiary filing/citation extracted from CC39_14314383_NATIONALMARINEMANUFACTURERSASSOCIATIONCA
+      (p.3, SHA-256 6639fb400dac…): "73 would broaden environmental protection compliance orders under the Canadian
+      Environmental Protection Act, 1999, including in relation to non-compliant imports. [2] As these powers are
+      implemente"'
+    actors_and_roles:
+    - name: CC39_14314383_NATIONALMARINEMANUFACTURERSASSOCIATIONCA
+      category: CC39_FILER
+      role: House 451/CC39 brief submission
+      interest: Record position on Bill C-39 (S.C. 2026, c. 36)
+    - name: Crown in Right of Canada
+      category: STATE
+      role: Enactor of Bill C-39
+      interest: Fast-tracked project & corridor approvals
+    follow_the_money: Submission CC39_14314383_NATIONALMARINEMANUFACTURERSASSOCIATIONCA addresses capital, regulatory-delay,
+      environmental, labour, or Indigenous rights-holder cost allocation under Bill C-39 (quantum UNQUANTIFIED —
+      volunteer research lead).
+    motive_and_quid_pro_quo: Stakeholder record placed before Parliament's CC39 committee during the 86-day passage
+      of S.C. 2026, c. 36.
+    beneficiaries_and_losers:
+      winners:
+      - Identified by counsel during review of brief record
+      losers:
+      - Kanien'kehá:ka (Mohawk) Nation (Kahnawake, Kanehsatà:ke, Tyendinaga; cross-ref Akwesasne)
+      successors:
+      - Ongoing implementation under S.C. 2026, c. 36
+    timeline_links:
+      antecedents:
+      - Bill C-5 (S.C. 2025, c. 2)
+      - Impact Assessment Act (2019)
+      aftermath:
+      - Royal Assent Dec. 16, 2026 (S.C. 2026, c. 36)
+      modern_successors:
+      - Volunteer counsel evidentiary review queue
+    linked_vectors:
+    - KAN-0001
+    primary_source: https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14314383/br-external/NationalMarineManufacturersAssociationCanada-e.pdf
+      (page 3, local cc39_corpus_fts5.sqlite)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation; _SHARED_CA_BILL_C39_VAULT
+    source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+    citation: 'House of Commons 451/CC39 Brief CC39_14314383_NATIONALMARINEMANUFACTURERSASSOCIATIONCA, p. 3 (SHA-256:
+      6639fb400dacf562…) [PUBLIC_CAPTURE_UNAUTHENTICATED]'
+    evidence_hook: Verbatim page-pinned CC39 record for volunteer researcher & counsel review (not verified, not
+      adjudicated).
+    source_artifact_id: CC39_14314383_NATIONALMARINEMANUFACTURERSASSOCIATIONCA
+    sha256_hash: 6639fb400dacf562835f52276ad735b744875362a36769ac99d2c2f6b85a4208
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2027-01-02'
+    vein_node: false
+  - vector_id: KAN-W3-0006
+    vector_name: 'CC39 Brief Evidence (Building Canada Strong Act (Bill C-39, S.C. 2026, c. 36)): BRIEF_MARINE_COMMERCE
+      p.1'
+    historical_date: '2026'
+    year_start: 2026
+    year_end: 2026
+    era: S7_WAVE2_CC39_DEEP_MINING
+    category: CC39 Corpus Deep-Mining Node
+    significance: HIGH
+    stratum: S7_WAVE2_CC39_DEEP_MINING
+    sector: Kanienkehaka_CC39_Deep_Mining
+    description: 'Grounded 451/CC39 evidentiary filing/citation extracted from BRIEF_MARINE_COMMERCE (p.1, SHA-256
+      994c4ccb0d4d…): "Chamber of Marine Commerce Submission on Bill C-39 Building Canada Strong Act Submitted to
+      the Legislative Committee on Bill C-39 October 20"'
+    actors_and_roles:
+    - name: BRIEF_MARINE_COMMERCE
+      category: CC39_FILER
+      role: House 451/CC39 brief submission
+      interest: Record position on Bill C-39 (S.C. 2026, c. 36)
+    - name: Crown in Right of Canada
+      category: STATE
+      role: Enactor of Bill C-39
+      interest: Fast-tracked project & corridor approvals
+    follow_the_money: Submission BRIEF_MARINE_COMMERCE addresses capital, regulatory-delay, environmental, labour,
+      or Indigenous rights-holder cost allocation under Bill C-39 (quantum UNQUANTIFIED — volunteer research lead).
+    motive_and_quid_pro_quo: Stakeholder record placed before Parliament's CC39 committee during the 86-day passage
+      of S.C. 2026, c. 36.
+    beneficiaries_and_losers:
+      winners:
+      - Identified by counsel during review of brief record
+      losers:
+      - Kanien'kehá:ka (Mohawk) Nation (Kahnawake, Kanehsatà:ke, Tyendinaga; cross-ref Akwesasne)
+      successors:
+      - Ongoing implementation under S.C. 2026, c. 36
+    timeline_links:
+      antecedents:
+      - Bill C-5 (S.C. 2025, c. 2)
+      - Impact Assessment Act (2019)
+      aftermath:
+      - Royal Assent Dec. 16, 2026 (S.C. 2026, c. 36)
+      modern_successors:
+      - Volunteer counsel evidentiary review queue
+    linked_vectors:
+    - KAN-0001
+    primary_source: https://www.ourcommons.ca/Content/Committee/451/CC39/Brief/BR14293431/br-external/ChamberOfMarineCommerce-e.pdf
+      (page 1, local cc39_corpus_fts5.sqlite)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation; _SHARED_CA_BILL_C39_VAULT
+    source_families:
+    - parliamentary_record
+    - public_capture_unauthenticated
+    citation: 'House of Commons 451/CC39 Brief BRIEF_MARINE_COMMERCE, p. 1 (SHA-256: 994c4ccb0d4dbb49…) [PUBLIC_CAPTURE_UNAUTHENTICATED]'
+    evidence_hook: Verbatim page-pinned CC39 record for volunteer researcher & counsel review (not verified, not
+      adjudicated).
+    source_artifact_id: BRIEF_MARINE_COMMERCE
+    sha256_hash: 994c4ccb0d4dbb49f546a194994cfc56fa3ce5b87caeb7f68d27b0ac1e90c346
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2027-01-02'
+    vein_node: false

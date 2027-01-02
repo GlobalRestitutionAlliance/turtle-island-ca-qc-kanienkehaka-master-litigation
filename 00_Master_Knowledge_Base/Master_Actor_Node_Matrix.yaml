@@ -1,113 +1,41 @@
 campaign: turtle-island-ca-qc-kanienkehaka-master-litigation
-total_entities: 24
+total_entities: 30
 entities:
 - name: Crown in Right of Canada
   category: STATE
   span: 2021-2026
-  mentions: 3
+  mentions: 9
   vectors:
-  - KAN-0005
-  - KAN-0004
   - KAN-0001
-- name: Supreme Court of Canada
-  category: COURT
-  span: 1982-2024
-  mentions: 2
-  vectors:
-  - KAN-0007
-  - KAN-0006
+  - KAN-0004
+  - KAN-0005
+  - KAN-W3-0001
+  - KAN-W3-0002
+  - KAN-W3-0003
+  - KAN-W3-0004
+  - KAN-W3-0005
+  - KAN-W3-0006
 - name: Parliament of Canada (45th Parl., 1st Sess.)
   category: LEGISLATURE
   span: 2025-2026
   mentions: 2
   vectors:
-  - KAN-0004
   - KAN-0001
+  - KAN-0004
 - name: Assembly of First Nations (AFN)
   category: INDIGENOUS_ORG
   span: 2025-2026
   mentions: 2
   vectors:
-  - KAN-0004
   - KAN-0001
-- name: Papacy / Holy See (Vatican)
-  category: CHURCH
-  span: 1452-1763
-  mentions: 1
-  vectors:
-  - KAN-0009
-- name: British Crown & French Crown
-  category: STATE
-  span: 1452-1763
-  mentions: 1
-  vectors:
-  - KAN-0009
-- name: Jacques Cartier / Samuel de Champlain
-  category: STATE
-  span: 1535-1609
-  mentions: 1
-  vectors:
-  - KAN-0013
-- name: French Crown / Jesuit & Sulpician Orders
-  category: CHURCH
-  span: 1680-1860
-  mentions: 1
-  vectors:
-  - KAN-0012
-- name: Department of Indian Affairs (later INAC / ISC / CIRNAC)
-  category: AGENCY
-  span: 1867-1996
-  mentions: 1
-  vectors:
-  - KAN-0008
-- name: Christian Churches (Catholic, Anglican, United, Presbyterian)
-  category: CHURCH
-  span: 1867-1996
-  mentions: 1
-  vectors:
-  - KAN-0008
-- name: RCMP / North-West Mounted Police
-  category: MILITARY_POLICE
-  span: 1867-1996
-  mentions: 1
-  vectors:
-  - KAN-0008
-- name: St. Lawrence Seaway Authority / Canada
-  category: AGENCY
-  span: 1954-1959
-  mentions: 1
-  vectors:
-  - KAN-0011
-- name: Municipality of Oka / SQ / Canadian Armed Forces
-  category: MILITARY_POLICE
-  span: 1990-1990
-  mentions: 1
-  vectors:
-  - KAN-VEC-0001
-- name: Kanien'kehá:ka of Kanehsatà:ke & Kahnawake
-  category: FIRST_NATION
-  span: 1990-1990
-  mentions: 1
-  vectors:
-  - KAN-VEC-0001
-- name: Mikisew Cree First Nation
-  category: FIRST_NATION
-  span: 2012-2019
-  mentions: 1
+  - KAN-0004
+- name: Supreme Court of Canada
+  category: COURT
+  span: 1982-2024
+  mentions: 2
   vectors:
   - KAN-0006
-- name: Mohawk Council of Kahnawake (MCK)
-  category: FIRST_NATION
-  span: 2020-2026
-  mentions: 1
-  vectors:
-  - KAN-0010
-- name: NWAC / Indigenous Leadership Initiative / Amnesty International
-  category: INDIGENOUS_ORG
-  span: 2021-2026
-  mentions: 1
-  vectors:
-  - KAN-0005
+  - KAN-0007
 - name: Prime Minister Mark Carney / Federal Cabinet
   category: EXECUTIVE
   span: 2026-2026
@@ -150,3 +78,117 @@ entities:
   mentions: 1
   vectors:
   - KAN-0003
+- name: NWAC / Indigenous Leadership Initiative / Amnesty International
+  category: INDIGENOUS_ORG
+  span: 2021-2026
+  mentions: 1
+  vectors:
+  - KAN-0005
+- name: Mikisew Cree First Nation
+  category: FIRST_NATION
+  span: 2012-2019
+  mentions: 1
+  vectors:
+  - KAN-0006
+- name: Municipality of Oka / SQ / Canadian Armed Forces
+  category: MILITARY_POLICE
+  span: 1990-1990
+  mentions: 1
+  vectors:
+  - KAN-VEC-0001
+- name: Kanien'kehá:ka of Kanehsatà:ke & Kahnawake
+  category: FIRST_NATION
+  span: 1990-1990
+  mentions: 1
+  vectors:
+  - KAN-VEC-0001
+- name: Mohawk Council of Kahnawake (MCK)
+  category: FIRST_NATION
+  span: 2020-2026
+  mentions: 1
+  vectors:
+  - KAN-0010
+- name: St. Lawrence Seaway Authority / Canada
+  category: AGENCY
+  span: 1954-1959
+  mentions: 1
+  vectors:
+  - KAN-0011
+- name: Department of Indian Affairs (later INAC / ISC / CIRNAC)
+  category: AGENCY
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - KAN-0008
+- name: Christian Churches (Catholic, Anglican, United, Presbyterian)
+  category: CHURCH
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - KAN-0008
+- name: RCMP / North-West Mounted Police
+  category: MILITARY_POLICE
+  span: 1867-1996
+  mentions: 1
+  vectors:
+  - KAN-0008
+- name: French Crown / Jesuit & Sulpician Orders
+  category: CHURCH
+  span: 1680-1860
+  mentions: 1
+  vectors:
+  - KAN-0012
+- name: Papacy / Holy See (Vatican)
+  category: CHURCH
+  span: 1452-1763
+  mentions: 1
+  vectors:
+  - KAN-0009
+- name: British Crown & French Crown
+  category: STATE
+  span: 1452-1763
+  mentions: 1
+  vectors:
+  - KAN-0009
+- name: Jacques Cartier / Samuel de Champlain
+  category: STATE
+  span: 1535-1609
+  mentions: 1
+  vectors:
+  - KAN-0013
+- name: BRIEF_KAHNAWAKE
+  category: CC39_FILER
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - KAN-W3-0001
+- name: BRIEF_HDI
+  category: CC39_FILER
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - KAN-W3-0002
+- name: BRIEF_MAC
+  category: CC39_FILER
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - KAN-W3-0003
+- name: CC39_14327101_CENTRALEDESSYNDICATSDUQUEBEC_067_261026_
+  category: CC39_FILER
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - KAN-W3-0004
+- name: CC39_14314383_NATIONALMARINEMANUFACTURERSASSOCIATIONCA
+  category: CC39_FILER
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - KAN-W3-0005
+- name: BRIEF_MARINE_COMMERCE
+  category: CC39_FILER
+  span: 2026-2026
+  mentions: 1
+  vectors:
+  - KAN-W3-0006

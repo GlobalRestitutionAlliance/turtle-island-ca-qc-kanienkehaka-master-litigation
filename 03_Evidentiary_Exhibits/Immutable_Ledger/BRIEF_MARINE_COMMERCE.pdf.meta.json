@@ -11,5 +11,11 @@
   "status": "PUBLIC_CAPTURE_UNAUTHENTICATED",
   "captured_at": "2026-12-30T07:45:50.941907+00:00",
   "custodian": "GRA automated local harvest (pending human/counsel review)",
-  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_MARINE_COMMERCE.pdf"
+  "repo_ledger_path": "03_Evidentiary_Exhibits/Immutable_Ledger/BRIEF_MARINE_COMMERCE.pdf",
+  "cas_schema": "cas.pointer/1",
+  "cas_sha256": "994c4ccb0d4dbb49f546a194994cfc56fa3ce5b87caeb7f68d27b0ac1e90c346",
+  "cas_rel": "objects/99/4c/994c4ccb0d4dbb49f546a194994cfc56fa3ce5b87caeb7f68d27b0ac1e90c346.pdf",
+  "cas_bytes": 401974,
+  "cas_ext": ".pdf",
+  "cas_linked_at": "2027-01-02T08:17:21Z"
 }

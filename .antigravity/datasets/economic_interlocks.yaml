@@ -1,0 +1,48 @@
+schema_version: '1.0'
+campaign: turtle-island-ca-qc-kanienkehaka-master-litigation
+total_interlocks: 3
+interlocks:
+- chain_id: KAN-INT-01
+  era_span: 1452–2026
+  actors: Papacy -> British/French Crowns -> Dominion of Canada -> Bill C-39 Cabinet
+  mechanism: Doctrine of Discovery -> Royal Proclamation / imperial charter -> 'Regions
+    of National Interest' unilateral geographic zoning
+  benefactors: Imperial & federal treasuries, licensed resource syndicates
+  cost_bearers: Affected First Nations & Indigenous rights-holders
+  linked_vectors:
+  - KAN-0001
+  - KAN-0010
+  - KAN-VEC-0001
+  - KAN-0011
+  status: PENDING_PRIMARY_SOURCE
+- chain_id: KAN-INT-02
+  era_span: 1867–2026
+  actors: Canada (s. 91(24) / Indian Act) -> Kanien'kehá:ka (Mohawk) Nation (Kahnawake,
+    Kanehsatà:ke, Tyendinaga; cross-ref Akwesasne)
+  mechanism: Charter/treaty/Crown-title capture -> infrastructure corridors -> fast-track
+    federal/provincial overrides
+  benefactors: Mining, energy, rail, hydro, port proponents & institutional lenders
+  cost_bearers: Treaty/title holders, downstream watersheds & taxpayers (remediation)
+  linked_vectors:
+  - KAN-0001
+  - KAN-0010
+  - KAN-VEC-0001
+  - KAN-0011
+  - KAN-0008
+  - KAN-0012
+  status: PENDING_PRIMARY_SOURCE
+- chain_id: KAN-INT-03
+  era_span: 2012–2026
+  actors: Parliament of Canada -> Major Projects Office -> Industry Associations (MAC/RAC/Enbridge/TC
+    Energy)
+  mechanism: Omnibus deregulation wave (C-38/C-45 -> C-5 -> C-39) compressing statutory
+    environmental & s. 35 review windows
+  benefactors: Commodity exporters, infrastructure funds, equity sponsors
+  cost_bearers: Indigenous technical review capacity & cumulative-effects baselines
+  linked_vectors:
+  - KAN-0001
+  - KAN-0010
+  - KAN-VEC-0001
+  - KAN-0011
+  - KAN-0008
+  status: PENDING_PRIMARY_SOURCE

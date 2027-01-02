@@ -1,0 +1,107 @@
+vector_index:
+  campaign: turtle-island-ca-qc-kanienkehaka-master-litigation
+  engine: retroactive_vein_strata_engine v1.0.0
+  stratum: S2_SEAWAY_AND_PORTS
+  total_vectors: 2
+  last_updated: '2026-12-30T07:46:59.545049+00:00'
+  vectors:
+  - vector_id: KAN-0010
+    vector_name: Port of Montreal Contrecœur, Rail/Bridge Logistics & Bill C-39 Corridor Brief
+    historical_date: 2020-2026
+    year_start: 2020
+    year_end: 2026
+    era: S2_SEAWAY_AND_PORTS
+    category: Active Trade Corridor
+    significance: HIGH
+    stratum: S2_SEAWAY_AND_PORTS
+    sector: CA_Strata
+    description: Mohawk Council of Kahnawake filed a formal CC39 brief contesting federal acceleration of port,
+      marine, and rail logistics on the St. Lawrence without FPIC or settlement of historic Seaway/Seigneury losses.
+    actors_and_roles:
+    - name: Mohawk Council of Kahnawake (MCK)
+      category: FIRST_NATION
+      role: CC39 brief filer
+      interest: Enforce FPIC & historic redress
+    follow_the_money: Ongoing St. Lawrence freight rents vs. zero redress for 1954-59 Seaway shoreline takings.
+    motive_and_quid_pro_quo: Protect Kahnawake sovereignty over St. Lawrence corridor.
+    beneficiaries_and_losers:
+      winners:
+      - Port/shipping/rail operators
+      losers:
+      - Kahnawake Mohawk Nation
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1535 Cartier (Hochelaga) & 1609 Champlain / 1680 Kahnawake Mission Grant
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & Port of Montreal Contrecœur / Seaway Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - KAN-0001
+    - KAN-0003
+    - KAN-0011
+    - KAN-VEC-0001
+    primary_source: MCK CC39 brief (local vault)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: Port of Montreal Contrecœur, Rail/Bridge Logistics & Bill C-39 Corridor Brief (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: BRIEF_KAHNAWAKE;BRIEF_PORT_AUTH;BRIEF_MARINE_COMMERCE
+    sha256_hash: d927093cd92366d25077c7946a97fb3181bf0bbd73ab5a2870b1da9fb0ef31ef
+    status: PUBLIC_CAPTURE_UNAUTHENTICATED
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true
+  - vector_id: KAN-0011
+    vector_name: St. Lawrence Seaway Expropriation (1954-59 — ~1,260 Acres)
+    historical_date: 1954-1959
+    year_start: 1954
+    year_end: 1959
+    era: S2_SEAWAY_AND_PORTS
+    category: Forced Shoreline Expropriation
+    significance: CRITICAL
+    stratum: S2_SEAWAY_AND_PORTS
+    sector: CA_Strata
+    description: Expropriated ~1,260 acres of Kahnawake riverfront for the Seaway channel, permanently severing
+      community connection to the river and destroying traditional fisheries & swimming beaches.
+    actors_and_roles:
+    - name: St. Lawrence Seaway Authority / Canada
+      category: AGENCY
+      role: Expropriating agency
+      interest: Ocean-to-Great-Lakes freight channel
+    follow_the_money: Decades of continental Seaway shipping tolls/trade built across unconsented Mohawk frontage.
+    motive_and_quid_pro_quo: Construct Seaway with minimal political resistance.
+    beneficiaries_and_losers:
+      winners:
+      - Global shipping & Great Lakes industry
+      losers:
+      - Kahnawake Mohawk Nation
+      successors: []
+    timeline_links:
+      antecedents:
+      - 1535 Cartier (Hochelaga) & 1609 Champlain / 1680 Kahnawake Mission Grant
+      aftermath:
+      - Bill C-39 (S.C. 2026, c. 36) & Port of Montreal Contrecœur / Seaway Corridors
+      modern_successors:
+      - Ongoing data-gathering & counsel-review draft
+    linked_vectors:
+    - KAN-0001
+    - KAN-0008
+    - KAN-0010
+    - KAN-VEC-0001
+    primary_source: Kahnawake Seaway grievance files (PENDING_PRIMARY_SOURCE)
+    corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
+    source_families:
+    - government_archive
+    - research_lead
+    citation: St. Lawrence Seaway Expropriation (1954-59 — ~1,260 Acres) (PENDING_PRIMARY_SOURCE)
+    evidence_hook: Data-gathering & counsel-review draft lead (not verified, not adjudicated).
+    source_artifact_id: null
+    sha256_hash: null
+    status: PENDING_PRIMARY_SOURCE
+    traceability_tier: 2
+    hardened_date: '2026-12-30'
+    vein_node: true

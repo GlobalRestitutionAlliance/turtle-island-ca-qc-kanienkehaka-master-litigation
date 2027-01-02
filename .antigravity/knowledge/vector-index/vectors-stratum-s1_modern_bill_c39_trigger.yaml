@@ -70,6 +70,12 @@ vector_index:
     - KAN-0010
     - KAN-0011
     - KAN-VEC-0001
+    - KAN-W3-0001
+    - KAN-W3-0002
+    - KAN-W3-0003
+    - KAN-W3-0004
+    - KAN-W3-0005
+    - KAN-W3-0006
     primary_source: parl.ca / laws-lois.justice.gc.ca — S.C. 2026, c. 36 (local vault)
     corroborating_sources: turtle-island-ca-nu-nunavut-inuit-master-litigation
     source_families:
